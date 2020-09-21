@@ -1,2 +1,3 @@
-* [Custom sort icons](#custom-sort-icons)
+* [Sort icons](#sort-icons)
 * [Bag icon](#bag-icon)
+* [Custom icons](#custom-icons)
