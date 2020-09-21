@@ -3,3 +3,19 @@ Welcome to the magento2-icon-packs wiki.
 > ⚠️ This is a work in progress!
 >
 > Please come back later
+
+## Custom sort icons
+
+Each icon pack also includes a custom icons for the sort up and sort down.
+
+To use these icons.
+Add them to the theme as a variable.
+
+```less
+@icon-sort-up: "\e710";
+@icon-sort-down: "\e711";
+```
+
+And edit the `Magento_Catalog/web/css/source/module/_toolbar.less`.
+In here change the `.sorter-action { .lib-icon-font(@icon-arrow-up); }` with `@icon-sort-up`.
+And change down here the `.sort-desc:before { @icon-arrow-down }` with `@icon-sort-down`.
