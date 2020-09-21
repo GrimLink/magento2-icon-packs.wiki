@@ -1,8 +1,6 @@
 Welcome to the magento2-icon-packs wiki.
 
-> ⚠️ This is a work in progress!
-
-## Custom sort icons
+## Sort icons
 
 Each icon pack also includes a custom icon for the sort up and sort down.
 
@@ -30,3 +28,7 @@ Add them to the theme as a variable or change the default value of the icon cart
 // Or replace the icon cart variable
 @icon-cart: "\e700";
 ```
+
+## Custom icons
+
+> ⚠️ Work in progress!
