@@ -2,7 +2,7 @@ Welcome to the magento2-icon-packs wiki.
 
 ## Sort icons
 
-Each icon pack also includes a custom icon for the sort up and sort down.
+Each icon pack* also includes a custom icon for the sort up and sort down.
 
 To use these icons.
 Add them to the theme as a variable.
@@ -18,7 +18,7 @@ And change down here the `.sort-desc:before { @icon-arrow-down }` with `@icon-so
 
 ## Bag icon
 
-Each icon pack also includes a custom icon for the bag.
+Each icon pack* also includes a custom icon for the bag.
 
 To use this icon.
 Add them to the theme as a variable or change the default value of the icon cart.
@@ -32,3 +32,7 @@ Add them to the theme as a variable or change the default value of the icon cart
 ## Custom icons
 
 > ⚠️ Work in progress!
+
+---
+
+_*Except the Core icons M2-Blank and M2-Luma_
