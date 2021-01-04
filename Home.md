@@ -33,6 +33,19 @@ Add them to the theme as a variable or change the default value of the icon cart
 
 _*Except the Core icons M2-Blank and M2-Luma_
 
+## Phone icon
+
+Each icon pack* also includes a custom icon for the phone.
+
+To use this icon.
+Add them to the theme as a variable.
+
+```less
+@icon-bag: "\e705";
+```
+
+_*Except the Core icons M2-Blank and M2-Luma_
+
 ## Custom icons
 
 Need another icon pack than what I offer.
