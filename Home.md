@@ -23,7 +23,7 @@ _*Except the Core icons M2-Blank and M2-Luma_
 Each icon pack* also includes a custom icon for the bag.
 
 To use this icon.
-Add them to the theme as a variable or change the default value of the icon cart.
+Add this to the theme as a variable or change the default value of the icon cart.
 
 ```less
 @icon-bag: "\e700";
@@ -38,10 +38,10 @@ _*Except the Core icons M2-Blank and M2-Luma_
 Each icon pack* also includes a custom icon for the phone.
 
 To use this icon.
-Add them to the theme as a variable.
+Add this to the theme as a variable.
 
 ```less
-@icon-bag: "\e705";
+@icon-phone: "\e705";
 ```
 
 _*Except the Core icons M2-Blank and M2-Luma_
